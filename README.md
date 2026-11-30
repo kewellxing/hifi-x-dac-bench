@@ -52,7 +52,7 @@ Chinese or English. Chinese and English content are authored independently.
 
 ## Free Edition
 
-The current public build is **HIFI X DAC Bench 3.6.0 Free Edition**.
+The current public build is **HIFI X DAC Bench 3.6.0 Free Technical Preview**.
 
 | Capability | Free |
 | --- | :---: |

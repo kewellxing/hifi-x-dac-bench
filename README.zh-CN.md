@@ -53,7 +53,7 @@ HIFI X DAC Bench 检查 Mac 到 USB DAC 之间的数字链路，并直接告诉�
 
 ## 当前免费版
 
-当前公开发布版本为 **HIFI X DAC Bench 3.6.0 免费版**。
+当前公开发布版本为 **HIFI X DAC Bench 3.6.0 免费技术预览版**。
 
 | 能力 | 免费版 |
 | --- | :---: |
