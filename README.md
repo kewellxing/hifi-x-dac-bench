@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Official website"></a>
-  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/latest"><img src="https://img.shields.io/badge/Download-Free_Preview-35c48c?style=for-the-badge" alt="Download free preview"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip"><img src="https://img.shields.io/badge/Download-macOS_arm64-35c48c?style=for-the-badge" alt="Download HIFI X DAC Bench for macOS arm64"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.sha256"><img src="https://img.shields.io/badge/SHA--256-Verify-d4a259?style=for-the-badge" alt="Verify SHA-256 checksum"></a>
   <img src="https://img.shields.io/badge/macOS-14.0%2B_(Apple_Silicon)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+ Apple Silicon">
   <img src="https://img.shields.io/badge/Status-Free_Preview-2b3137?style=for-the-badge" alt="Free Preview">
 </p>
@@ -85,6 +86,8 @@ estimated.
 
 ## Download and installation
 
+**Direct download:** [HIFI X DAC Bench 3.6.0 Free Technical Preview for macOS arm64](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip)
+
 ### Requirements
 
 - macOS 14.0 or later
@@ -93,8 +96,9 @@ estimated.
 
 ### Install
 
-1. Download the latest Free Preview archive from the repository's
-   [Releases](https://github.com/kewellxing/hifi-x-dac-bench/releases) page.
+1. Download the
+   [macOS arm64 ZIP](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip).
+   Do not download the automatically generated **Source code** archives.
 2. Verify the published SHA-256 checksum before opening it.
 3. Move `HIFI X DAC Bench Preview.app` to `Applications`.
 4. On first launch, use **System Settings → Privacy & Security → Open Anyway**

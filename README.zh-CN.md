@@ -11,7 +11,8 @@
 
 <p align="center">
   <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/官方网站-hifixplayer.com-d4a259?style=for-the-badge" alt="官方网站"></a>
-  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/latest"><img src="https://img.shields.io/badge/下载-免费预览版-35c48c?style=for-the-badge" alt="下载免费预览版"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip"><img src="https://img.shields.io/badge/下载-macOS_arm64-35c48c?style=for-the-badge" alt="下载 macOS arm64 免费技术预览版"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.sha256"><img src="https://img.shields.io/badge/SHA--256-校验-d4a259?style=for-the-badge" alt="校验 SHA-256"></a>
   <img src="https://img.shields.io/badge/macOS-14.0%2B_(Apple_Silicon)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+ Apple Silicon">
   <img src="https://img.shields.io/badge/版本-免费预览版-2b3137?style=for-the-badge" alt="免费预览版">
 </p>
@@ -83,6 +84,8 @@ SINAD、THD+N、模拟频响、输出阻抗、耳放推力、底噪或真实听�
 
 ## 下载与安装
 
+**直接下载：** [HIFI X DAC Bench 3.6.0 免费技术预览版（macOS arm64）](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip)
+
 ### 系统要求
 
 - macOS 14.0 或更高版本
@@ -91,7 +94,8 @@ SINAD、THD+N、模拟频响、输出阻抗、耳放推力、底噪或真实听�
 
 ### 安装
 
-1. 在仓库的 [Releases](https://github.com/kewellxing/hifi-x-dac-bench/releases) 页面下载最新免费预览包。
+1. 直接下载 [macOS arm64 ZIP](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip)。
+   不要下载 GitHub 自动生成的 **Source code** 源码压缩包。
 2. 打开前核对发布页提供的 SHA-256 校验值。
 3. 将 `HIFI X DAC Bench Preview.app` 移入 `Applications`。
 4. 当前预览版使用 ad-hoc 签名。如果 Gatekeeper 拦截，请在
