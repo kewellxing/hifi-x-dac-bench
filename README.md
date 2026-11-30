@@ -1,0 +1,141 @@
+<p align="center">
+  <img src="assets/app-icon.png" alt="HIFI X DAC Bench app icon" width="112" height="112">
+</p>
+
+<h1 align="center">HIFI X DAC Bench</h1>
+
+<p align="center">
+  <strong>A plain-language USB DAC checkup for macOS</strong><br>
+  Digital transport · Device identity · Rate switching · Stability · Compatibility
+</p>
+
+<p align="center">
+  <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Official website"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/latest"><img src="https://img.shields.io/badge/Download-Free_Preview-35c48c?style=for-the-badge" alt="Download free preview"></a>
+  <img src="https://img.shields.io/badge/macOS-14.0%2B_(Apple_Silicon)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+ Apple Silicon">
+  <img src="https://img.shields.io/badge/Status-Free_Preview-2b3137?style=for-the-badge" alt="Free Preview">
+</p>
+
+<p align="center">
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="docs/FREE-VS-PRO.md">Free vs Pro</a>
+</p>
+
+---
+
+<p align="center">
+  <img src="assets/screenshots/07-comparison-en.png" alt="HIFI X DAC Bench Free Edition architecture comparison" width="100%">
+</p>
+
+> **About this repository:** HIFI X DAC Bench is commercial, closed-source
+> macOS software. This official public repository hosts verified GitHub
+> Releases, checksums, user-facing documentation, screenshots, and community
+> issue reporting. The application source code and Pro distribution files are
+> not published here.
+
+## What it answers
+
+HIFI X DAC Bench checks the path between a Mac and a USB DAC. It gives a
+direct conclusion about what worked, what limited the result, when to be
+careful, and how confident the user should be.
+
+It is designed for questions such as:
+
+- Does this DAC switch sample rates cleanly on macOS?
+- Can it recover after a rate change without a long silent gap?
+- Can macOS obtain exclusive access and restore the device safely?
+- Does the USB path remain stable under high-rate and host-load conditions?
+- Is the DAC being identified as the correct model, or only as an unknown device?
+- Which warnings matter before trusting a playback or review session?
+
+Every technical term and measurement is explained in the app in plain
+Chinese or English. Chinese and English content are authored independently.
+
+## Free Edition
+
+The current public build is **HIFI X DAC Bench 3.6.0 Free Edition**.
+
+| Capability | Free |
+| --- | :---: |
+| USB DAC scan, manufacturer/product identity, VID:PID, firmware and serial display | Yes |
+| Fixed five-second quick check | Yes |
+| Seven-axis digital-path grades and core KPI values | Yes |
+| Plain-language verdict, strengths, limitations and confidence | Yes |
+| Metric guide and measurement-boundary explanations | Yes |
+| Two fixed reference comparisons | Yes |
+| Basic USB topology check | Yes |
+| Basic PNG report with `FREE EDITION` marking | Yes |
+| All critical warnings and safety failures | Yes |
+| Complete Chinese and English experience | Yes |
+
+See [Free vs Pro](docs/FREE-VS-PRO.md) for the planned edition boundary.
+
+## What the result means
+
+The headline grade describes **the macOS-to-DAC digital path on the tested
+Mac, USB port, cable, and connection topology**. It does not describe the
+DAC's complete analog sound quality.
+
+Without an external high-performance ADC or laboratory equipment, HIFI X DAC
+Bench does not claim to measure SINAD, THD+N, analog frequency response,
+output impedance, headphone-drive capability, noise floor, or subjective
+sound. Those items are clearly marked as **not measured** rather than
+estimated.
+
+> A digital-transport grade is not an analog audio score.
+
+## Download and installation
+
+### Requirements
+
+- macOS 14.0 or later
+- Apple Silicon Mac (`arm64`)
+- A standard USB Audio Class device for hardware testing
+
+### Install
+
+1. Download the latest Free Preview archive from the repository's
+   [Releases](https://github.com/kewellxing/hifi-x-dac-bench/releases) page.
+2. Verify the published SHA-256 checksum before opening it.
+3. Move `HIFI X DAC Bench Preview.app` to `Applications`.
+4. On first launch, use **System Settings → Privacy & Security → Open Anyway**
+   if Gatekeeper blocks the current ad-hoc signed preview.
+
+This preview is not yet Apple-notarized. Never disable Gatekeeper globally,
+and only run a build downloaded from the official GitHub Release or
+[hifixplayer.com](https://www.hifixplayer.com/).
+
+## Screenshots and privacy
+
+All public screenshots are reviewed copies. USB serial numbers and other
+device-identifying metadata are removed before publication. Original
+marketing captures are not committed to this repository.
+
+The reusable OCR redaction workflow is documented in
+[docs/SCREENSHOTS.md](docs/SCREENSHOTS.md).
+
+![HIFI X DAC Bench Free Preview](assets/social-preview.png)
+
+## Support and feedback
+
+- **Bug reports:** [Open an issue](https://github.com/kewellxing/hifi-x-dac-bench/issues/new?template=bug-report.yml)
+- **DAC compatibility reports:** [Share a result](https://github.com/kewellxing/hifi-x-dac-bench/issues/new?template=dac-compatibility.yml)
+- **Feature requests:** [Suggest an improvement](https://github.com/kewellxing/hifi-x-dac-bench/issues/new?template=feature-request.yml)
+- **Security or privacy:** Follow [SECURITY.md](SECURITY.md)
+- **Official website:** [hifixplayer.com](https://www.hifixplayer.com/)
+
+Do not publish license keys, order information, private serial numbers, or
+unredacted diagnostic screenshots in a GitHub issue.
+
+## Privacy
+
+HIFI X DAC Bench is a local diagnostic utility. The Free Edition has no
+account requirement, advertising SDK, telemetry, or cloud upload workflow.
+Read [PRIVACY.md](PRIVACY.md) for the exact scope.
+
+---
+
+<p align="center">
+  <sub>© 2026 HIFI X Player. All rights reserved. Digital-path results are
+  reported separately from analog audio claims.</sub>
+</p>
+

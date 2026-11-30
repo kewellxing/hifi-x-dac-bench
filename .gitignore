@@ -1,0 +1,38 @@
+.DS_Store
+**/.DS_Store
+
+# Local build products and application bundles
+.build/
+DerivedData/
+dist/
+*.app/
+**/*.app/
+
+# Release archives are attached to GitHub Releases, not committed
+*.dmg
+*.pkg
+*.zip
+*.xcarchive
+
+# Credentials and private configuration
+*.key
+*.pem
+*.p12
+*.cer
+*.mobileprovision
+.env
+.env.*
+Secrets/
+secrets/
+
+# Local editor and operating-system metadata
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# Raw screenshots can contain private device identifiers.
+# Only reviewed copies in assets/screenshots/ may be committed.
+raw-screenshots/
+source-screenshots/
+
