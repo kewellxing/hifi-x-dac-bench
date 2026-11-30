@@ -1,0 +1,48 @@
+name: "Feature request / 功能建议"
+description: "Suggest a usability, measurement, comparison, or documentation improvement / 建议改进界面、测量、对比或文档"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: "What problem would this solve? / 这项改动解决什么问题？"
+      description: "Describe the user need before proposing a control or screen. / 请先说明用户需求，再描述具体控件或页面。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed improvement / 建议方案"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area / 范围"
+      options:
+        - "Verdict and explanations / 结论与解释"
+        - "Device identity / 设备识别"
+        - "Digital-path measurements / 数字链路测量"
+        - "Comparison profiles / 对比档案"
+        - "Diagnostics / 故障排查"
+        - "Reports and exports / 报告与导出"
+        - "Chinese or English copy / 中英文内容"
+        - "Documentation / 文档"
+        - "Other / 其他"
+    validations:
+      required: true
+
+  - type: textarea
+    id: boundary
+    attributes:
+      label: "Measurement or hardware caveat / 测量或硬件边界"
+      description: "State whether the idea requires an external ADC, loopback, or laboratory equipment. / 请说明是否需要外接 ADC、环回或实验室设备。"
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Additional context / 补充信息"
+

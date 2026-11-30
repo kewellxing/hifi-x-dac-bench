@@ -1,0 +1,12 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official website / 官方网站
+    url: https://www.hifixplayer.com/
+    about: Product information, support, and official download links.
+  - name: Privacy and security policy
+    url: https://github.com/kewellxing/hifi-x-dac-bench/security/policy
+    about: Read the security and privacy guidance before posting diagnostics.
+  - name: Support email / 支持邮箱
+    url: mailto:support@hifixplayer.com
+    about: Contact support for purchase, privacy, or non-public security matters.
+

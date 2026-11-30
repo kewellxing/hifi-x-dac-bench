@@ -1,0 +1,86 @@
+name: "DAC compatibility report / DAC 兼容性报告"
+description: "Share a reviewed digital-path result for a USB DAC / 分享经过隐私复核的 USB DAC 数字链路结果"
+title: "[DAC] <Brand & Model> — <PASS / PARTIAL / ISSUE>"
+labels: ["dac-compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post a serial number, Core Audio UID, or unredacted full-screen
+        capture. A reviewed result table or redacted screenshot is enough.
+
+        请勿发布序列号、Core Audio UID 或未脱敏全屏截图。经过复核的结果表
+        或脱敏截图即可。
+
+  - type: input
+    id: dac
+    attributes:
+      label: "DAC brand and model / DAC 品牌与型号"
+      placeholder: "e.g. Topping DX5 II"
+    validations:
+      required: true
+
+  - type: input
+    id: ids
+    attributes:
+      label: "USB VID:PID and firmware / USB VID:PID 与固件"
+      placeholder: "e.g. 152A:8750, firmware 2.58"
+
+  - type: input
+    id: system
+    attributes:
+      label: "Mac and macOS / Mac 与 macOS 版本"
+      placeholder: "e.g. Mac mini M4, macOS 15.2"
+    validations:
+      required: true
+
+  - type: input
+    id: connection
+    attributes:
+      label: "Cable and connection path / 线材与连接路径"
+      placeholder: "e.g. direct USB-C to USB-B; no hub"
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: "DAC Bench version / DAC Bench 版本"
+      placeholder: "e.g. 3.6.0 (360), Free"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: "Overall digital-path result / 数字链路总评"
+      options:
+        - "PASS — No material issue observed / 未发现实质问题"
+        - "PARTIAL — Some rates or recovery checks failed / 部分采样率或恢复检查异常"
+        - "ISSUE — Reproducible failure or unsafe behavior / 可复现故障或危险行为"
+        - "INCONCLUSIVE — Device occupancy or environment prevented a valid test / 环境导致无法得出有效结论"
+    validations:
+      required: true
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: "Observed rates and limits / 实测采样率与限制"
+      description: "Include the warning or limitation shown by the app. Do not estimate missing values. / 写清应用显示的警告与限制，不要补猜未测项目。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: "Other behavior / 其他表现"
+      placeholder: "Clicks, mute timing, rate-switch recovery, Hog Mode, DoP test, etc."
+
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "Privacy confirmation / 隐私确认"
+      options:
+        - label: "I removed all serial numbers, UIDs, credentials, and private paths from text and attachments. / 我已从文字与附件中删除所有序列号、UID、凭据和个人路径。"
+          required: true
+
