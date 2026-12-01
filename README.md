@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/Website-hifixplayer.com-d4a259?style=for-the-badge" alt="Official website"></a>
-  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip"><img src="https://img.shields.io/badge/Download-macOS_arm64-35c48c?style=for-the-badge" alt="Download HIFI X DAC Bench for macOS arm64"></a>
-  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.sha256"><img src="https://img.shields.io/badge/SHA--256-Verify-d4a259?style=for-the-badge" alt="Verify SHA-256 checksum"></a>
+  <a href="https://www.hifixplayer.com/dac-bench"><img src="https://img.shields.io/badge/Website-hifixplayer.com/dac--bench-d4a259?style=for-the-badge" alt="Official website"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.zip"><img src="https://img.shields.io/badge/Download-v3.6.1_macOS_arm64-35c48c?style=for-the-badge" alt="Download HIFI X DAC Bench v3.6.1 for macOS arm64"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.sha256"><img src="https://img.shields.io/badge/SHA--256-Verify-d4a259?style=for-the-badge" alt="Verify SHA-256 checksum"></a>
   <img src="https://img.shields.io/badge/macOS-14.0%2B_(Apple_Silicon)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+ Apple Silicon">
-  <img src="https://img.shields.io/badge/Status-Free_Preview-2b3137?style=for-the-badge" alt="Free Preview">
+  <a href="https://www.hifixplayer.com/buy.html?product=dac-bench"><img src="https://img.shields.io/badge/Pro-US%246.99_%2F_%C2%A549-e5b567?style=for-the-badge" alt="Upgrade to Pro"></a>
 </p>
 
 <p align="center">
@@ -51,9 +51,9 @@ It is designed for questions such as:
 Every technical term and measurement is explained in the app in plain
 Chinese or English. Chinese and English content are authored independently.
 
-## Free Edition
+## Free Edition & Pro Unlock
 
-The current public build is **HIFI X DAC Bench 3.6.0 Free Technical Preview**.
+The current public build is **HIFI X DAC Bench 3.6.1** (Free Edition out of the box, with built-in 100% offline Ed25519 Pro license activation — **US$6.99 / ¥49 one-time** at [hifixplayer.com/dac-bench](https://www.hifixplayer.com/dac-bench)).
 
 | Capability | Free |
 | --- | :---: |
@@ -86,7 +86,7 @@ estimated.
 
 ## Download and installation
 
-**Direct download:** [HIFI X DAC Bench 3.6.0 Free Technical Preview for macOS arm64](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip)
+**Direct download:** [HIFI X DAC Bench 3.6.1 for macOS arm64](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.zip)
 
 ### Requirements
 
@@ -97,12 +97,14 @@ estimated.
 ### Install
 
 1. Download the
-   [macOS arm64 ZIP](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip).
+   [macOS arm64 ZIP](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.zip).
    Do not download the automatically generated **Source code** archives.
 2. Verify the published SHA-256 checksum before opening it.
-3. Move `HIFI X DAC Bench Preview.app` to `Applications`.
+3. Move `HIFI X DAC Bench.app` to `Applications`.
 4. On first launch, use **System Settings → Privacy & Security → Open Anyway**
-   if Gatekeeper blocks the current ad-hoc signed preview.
+   if Gatekeeper blocks the current ad-hoc signed build.
+5. Optional: click **Activate Pro** in the top bar to unlock Pro features with
+   an offline license purchased at [hifixplayer.com/dac-bench](https://www.hifixplayer.com/dac-bench).
 
 This preview is not yet Apple-notarized. Never disable Gatekeeper globally,
 and only run a build downloaded from the official GitHub Release or

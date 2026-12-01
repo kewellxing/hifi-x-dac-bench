@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://www.hifixplayer.com/"><img src="https://img.shields.io/badge/官方网站-hifixplayer.com-d4a259?style=for-the-badge" alt="官方网站"></a>
-  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip"><img src="https://img.shields.io/badge/下载-macOS_arm64-35c48c?style=for-the-badge" alt="下载 macOS arm64 免费技术预览版"></a>
-  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.sha256"><img src="https://img.shields.io/badge/SHA--256-校验-d4a259?style=for-the-badge" alt="校验 SHA-256"></a>
+  <a href="https://www.hifixplayer.com/dac-bench?lang=zh"><img src="https://img.shields.io/badge/官方网站-hifixplayer.com/dac--bench-d4a259?style=for-the-badge" alt="官方网站"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.zip"><img src="https://img.shields.io/badge/下载-v3.6.1_macOS_arm64-35c48c?style=for-the-badge" alt="下载 HIFI X DAC Bench v3.6.1 macOS arm64"></a>
+  <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.sha256"><img src="https://img.shields.io/badge/SHA--256-校验-d4a259?style=for-the-badge" alt="校验 SHA-256"></a>
   <img src="https://img.shields.io/badge/macOS-14.0%2B_(Apple_Silicon)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+ Apple Silicon">
-  <img src="https://img.shields.io/badge/版本-免费预览版-2b3137?style=for-the-badge" alt="免费预览版">
+  <a href="https://www.hifixplayer.com/buy.html?product=dac-bench&lang=zh"><img src="https://img.shields.io/badge/Pro_买断-US%246.99_%2F_%C2%A549-e5b567?style=for-the-badge" alt="升级 Pro 买断"></a>
 </p>
 
 <p align="center">
@@ -52,9 +52,9 @@ HIFI X DAC Bench 检查 Mac 到 USB DAC 之间的数字链路，并直接告诉�
 应用里的专业词和测量指标都有就地说明，不只给数值。中文与 English
 分别编写，不依赖实时机器翻译。
 
-## 当前免费版
+## 当前免费版与 Pro 原地解锁
 
-当前公开发布版本为 **HIFI X DAC Bench 3.6.0 免费技术预览版**。
+当前公开发布版本为 **HIFI X DAC Bench 3.6.1**（开箱即用免费版，内置 100% 离线 Ed25519 许可证激活窗口；前往 [hifixplayer.com/dac-bench](https://www.hifixplayer.com/dac-bench?lang=zh) 可一次性买断 Pro：**US$6.99 / ¥49**，无需重装）。
 
 | 能力 | 免费版 |
 | --- | :---: |
@@ -84,7 +84,7 @@ SINAD、THD+N、模拟频响、输出阻抗、耳放推力、底噪或真实听�
 
 ## 下载与安装
 
-**直接下载：** [HIFI X DAC Bench 3.6.0 免费技术预览版（macOS arm64）](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip)
+**直接下载：** [HIFI X DAC Bench 3.6.1（macOS arm64）](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.zip)
 
 ### 系统要求
 
@@ -94,12 +94,13 @@ SINAD、THD+N、模拟频响、输出阻抗、耳放推力、底噪或真实听�
 
 ### 安装
 
-1. 直接下载 [macOS arm64 ZIP](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.0-free-preview.1/HIFI-X-DAC-Bench-3.6.0-free-preview.1-arm64.zip)。
+1. 直接下载 [macOS arm64 ZIP](https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.zip)。
    不要下载 GitHub 自动生成的 **Source code** 源码压缩包。
 2. 打开前核对发布页提供的 SHA-256 校验值。
-3. 将 `HIFI X DAC Bench Preview.app` 移入 `Applications`。
-4. 当前预览版使用 ad-hoc 签名。如果 Gatekeeper 拦截，请在
+3. 将 `HIFI X DAC Bench.app` 移入 `Applications`。
+4. 当前构建使用 ad-hoc 签名。如果 Gatekeeper 拦截，请在
    **系统设置 → 隐私与安全性** 中选择 **仍要打开**。
+5. 可选：点击顶部栏 **激活 Pro**，粘贴在 [hifixplayer.com/dac-bench](https://www.hifixplayer.com/dac-bench?lang=zh) 购买的离线许可证即可原地解锁 Pro 全部能力。
 
 当前预览版尚未通过 Apple 公证。不要全局关闭 Gatekeeper，只应运行来自
 官方 GitHub Release 或 [hifixplayer.com](https://www.hifixplayer.com/) 的构建。

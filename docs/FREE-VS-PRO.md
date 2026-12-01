@@ -37,7 +37,6 @@ remain part of the product roadmap and are not available for purchase yet.
 
 ## Pro availability
 
-No Pro price, activation method, or purchase date should be inferred from
-this document. Pro will open only after the official website, licensing flow,
-refund terms, and release checklist are ready.
+HIFI X DAC Bench Pro is available as a one-time single-Mac license (**US$6.99 / ¥49**, tax included, one year of updates + permanent offline use) at [hifixplayer.com/dac-bench](https://www.hifixplayer.com/dac-bench).
+Purchase via Paddle and activate directly inside the Free app using your Mac's 20-character machine code and 100% offline Ed25519 license.
 

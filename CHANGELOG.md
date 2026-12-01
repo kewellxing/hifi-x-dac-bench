@@ -3,6 +3,14 @@
 All notable public releases of HIFI X DAC Bench are documented here.
 Application source code remains private.
 
+## [3.6.1] - 2026-12-01
+
+### Added
+
+- Built-in 100% offline Ed25519 Pro license activation (`License & Pro Activation` sheet, machine code copy, macOS Keychain storage under `com.mackewell.hifidacbench.license`).
+- Single unified macOS app bundle (`HIFI X DAC Bench.app`, `com.mackewell.hifidacbench`): starts as Free Edition and unlocks all Pro capabilities in-place upon activation (one-time US$6.99 / ¥49 at `https://www.hifixplayer.com/dac-bench`).
+- Automatic removal of the `FREE EDITION` PNG report watermark once Pro is activated.
+
 ## [3.6.0] - Free Preview
 
 ### Added
