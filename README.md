@@ -24,7 +24,7 @@
 ---
 
 <p align="center">
-  <img src="assets/screenshots/07-comparison-en.png" alt="HIFI X DAC Bench Free Edition architecture comparison" width="100%">
+  <img src="assets/screenshots/02-overview-en.png" alt="HIFI X DAC Bench digital transport result on macOS" width="100%">
 </p>
 
 > **About this repository:** HIFI X DAC Bench is commercial, closed-source
