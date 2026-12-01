@@ -24,7 +24,7 @@
 ---
 
 <p align="center">
-  <img src="assets/screenshots/03-comparison-zh.png" alt="HIFI X DAC Bench 免费版中文架构对比" width="100%">
+  <img src="assets/screenshots/01-result-overview-zh.png" alt="HIFI X DAC Bench 在 macOS 上的数字传输检测结果" width="100%">
 </p>
 
 > **关于本仓库：** HIFI X DAC Bench 是闭源商业 macOS 软件。这里仅发布经过验证的
