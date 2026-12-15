@@ -14,7 +14,7 @@
   <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.zip"><img src="https://img.shields.io/badge/Download-v3.6.1_macOS_arm64-35c48c?style=for-the-badge" alt="Download HIFI X DAC Bench v3.6.1 for macOS arm64"></a>
   <a href="https://github.com/kewellxing/hifi-x-dac-bench/releases/download/v3.6.1/HIFI-X-DAC-Bench-3.6.1-arm64.sha256"><img src="https://img.shields.io/badge/SHA--256-Verify-d4a259?style=for-the-badge" alt="Verify SHA-256 checksum"></a>
   <img src="https://img.shields.io/badge/macOS-14.0%2B_(Apple_Silicon)-1f2428?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 14+ Apple Silicon">
-  <a href="https://www.hifixplayer.com/buy.html?product=dac-bench"><img src="https://img.shields.io/badge/Pro-US%246.99_%2F_%C2%A549-e5b567?style=for-the-badge" alt="Upgrade to Pro"></a>
+  <a href="https://www.hifixplayer.com/buy?product=dac-bench"><img src="https://img.shields.io/badge/Pro-US%246.99_%2F_%C2%A549-e5b567?style=for-the-badge" alt="Upgrade to Pro"></a>
 </p>
 
 <p align="center">
